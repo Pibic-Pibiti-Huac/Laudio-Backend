@@ -44,7 +44,7 @@ def get_audio_transcribed():
 
     except Exception as e: # captura erros no processo
         print(f"LOG: ERROR WHILE PROCESSING: {e}")
-        return jsonify({"Error": {e}}), 400
+        return jsonify({"Error": str(e)}), 400
 
 def run_app():
     app.run(host=HOST, port=PORT) # roda a aplicação, especificando HOST e porta
